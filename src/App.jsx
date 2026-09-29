@@ -117,23 +117,11 @@ function Header() {
 
 function HeroPhones() {
   return (
-    <div className="relative mx-auto flex w-full max-w-[580px] items-end justify-center">
+    <div className="relative mx-auto flex w-full items-center justify-center">
       <img
-        src="/images/hero/search.png?v=18"
-        alt="Search clothes in Moda"
-        className="relative z-10 mb-8 hidden w-[42%] drop-shadow-md sm:block"
-        draggable="false"
-      />
-      <img
-        src="/images/hero/home.png?v=18"
-        alt="Moda home feed"
-        className="relative z-20 w-[72%] drop-shadow-md sm:-mx-[8%] sm:w-[50%]"
-        draggable="false"
-      />
-      <img
-        src="/images/hero/outfits.png?v=20"
-        alt="Build outfits in Moda"
-        className="relative z-10 mb-8 hidden w-[40%] drop-shadow-md sm:block"
+        src="/images/hero/hero.png?v=2"
+        alt="Moda outfit builder, home feed, and color search"
+        className="w-full max-w-none md:-ml-[9%] md:w-[128%]"
         draggable="false"
       />
     </div>
@@ -145,7 +133,7 @@ export default function App() {
     <div className="min-h-screen bg-cream text-ink">
       <Header />
 
-      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-2 md:px-8 md:pb-24 md:pt-16">
+      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[5fr_7fr] md:px-8 md:pb-24 md:pt-16">
         <div>
           <h1 className="font-display text-5xl font-extrabold uppercase leading-[0.92] tracking-tight md:text-6xl lg:text-7xl">
             Find clothes
