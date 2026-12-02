@@ -1,85 +1,103 @@
 # Privacy Policy
 
-**Last updated:** August 28, 2026
+**Last updated:** December 1, 2026
 
-Moda Technologies Inc. ("Moda," "we," "us," or "our") operates the Moda mobile application for iOS and Android (the "App"). This Privacy Policy explains what information we collect, how we use it, and the choices you have.
+Moda Technologies Inc. ("Moda," "we," "us," or "our") operates the Moda mobile application for iOS and Android (the "App"), the website at mymoda.style, and related pages and features, including shared outfit pages (together, the "Services"). This Privacy Policy explains what information we collect, how we use and disclose it, and the choices you have.
 
-By using the App, you agree to the collection and use of information as described in this policy. If you do not agree, please do not use the App.
+By using the Services, you agree to the collection, use, and disclosure of information as described in this policy. If you do not agree, please do not use the Services.
 
 ## 1. Information We Collect
 
-### Account Information
-When you sign up, we collect information provided through the sign-in method you use, such as Sign in with Apple or Google Sign-In (or any other sign-in method we support). This may include your name, email address (including Apple's private relay email if you use Sign in with Apple), and a unique account identifier.
+### Information You Provide
 
-### Photos You Take In-App
-Certain features ask you to take a photo directly within the App:
+- **Account and profile information.** When you create an account, we collect information such as your name, email address, account credentials, date of birth, and country. If you sign in through a third-party service such as Sign in with Apple or Google Sign-In, we receive information from that service, which may include your name, email address (including Apple's private relay email, if you use it), and a unique account identifier.
+- **Preferences.** We collect information you provide to personalize your experience, such as your style and shopping preferences, preferred brands, and budget.
+- **Content you create.** We collect the items you save and the collections and outfits you create, including the names you give them.
+- **Communications.** We collect information you provide when you contact us, submit feedback, or respond to questions or surveys.
 
-- **Color analysis (selfie):** If you use our color-matching feature, we access your camera to capture a selfie. This image is processed on-device or transmitted securely for the sole purpose of generating your color analysis. **We do not store or retain this photo.** It is discarded after processing.
+### Camera and Photos
 
-We do not currently offer a feature to upload or store a personal wardrobe or clothing photos. If we introduce such a feature in the future, we will update this Privacy Policy to describe how those images are collected, stored, and used before the feature becomes available.
+Certain features, such as color analysis and color search, ask you to take or select a photo. **These photos are processed on your device. We do not upload, store, or retain them.** We store only the results of the analysis, such as your color season, undertone, palette, and related color attributes, with your profile so that we can personalize the Services for you.
 
-### Usage and Device Information
-We may collect information about how you use the App and the device you use it on, such as app interactions, general device type and operating system, and crash or performance diagnostics. We may use third-party analytics or crash-reporting services to help us understand and improve App performance and reliability; if we do, this policy will be updated to name those services.
+We do not currently offer a feature to upload or store photos of you or your personal wardrobe. If we introduce such a feature, we will update this Privacy Policy before it becomes available.
 
-### Shopping and Preference Data
-We collect information you provide to personalize your experience, such as your stated style preferences, budget tier, saved/favorited items, and search activity within the App.
+### Information Collected Automatically
 
-### Affiliate Purchases
-When you tap through to a retailer from the App, we may share limited technical information (such as a click or referral identifier) with our affiliate network partner(s) and the retailer, so that any resulting purchase can be correctly attributed. We do not receive your payment information, and any purchase you make happens entirely on the retailer's own website or app, subject to their own privacy policy.
+- **Usage information.** We collect information about how you use the Services, such as the products and content you view, save, or tap, the searches you run, the features you use, the links you follow to retailers, and the timing, frequency, and duration of your activity.
+- **Device and log information.** We collect information such as your device type, operating system, app version, IP address, identifiers generated by the App, and diagnostic and performance data.
+If you use the Services without an account, we collect this information in association with an identifier generated by the App, and we may associate it with your account if you later create one.
+
+### Information from Third Parties
+
+We may receive information from sign-in providers, as described above, and from affiliate network partners and retailers, such as confirmation that a purchase was made through a link in the Services. We do not receive your payment information.
 
 ## 2. How We Use Your Information
 
 We use the information we collect to:
 
-- Provide, operate, and personalize the App's features (including recommendations and color analysis)
-- Maintain your account and authenticate your access
-- Monitor, diagnose, and improve App performance and reliability
-- Communicate with you about your account or the App
-- Comply with legal obligations
+- Provide, operate, and maintain the Services
+- Personalize your experience, including the products, recommendations, and outfit suggestions you see
+- Create and maintain your account and authenticate your access
+- Understand how the Services are used, and analyze, improve, and develop the Services and new features
+- Monitor and diagnose performance, and protect the security and integrity of the Services, including by detecting and preventing fraud and abuse
+- Communicate with you about your account or the Services, and respond to your requests
+- Comply with legal obligations and enforce our terms
+We may de-identify or aggregate information so that it no longer identifies you, and we may use and disclose that information for any lawful purpose.
 
 ## 3. How We Share Your Information
 
 We do not sell your personal information. We may share information with:
 
-- **Service providers** who help us operate the App (e.g., hosting, analytics, or crash-reporting providers), bound by confidentiality and data-protection obligations
-- **Affiliate network partners and retailers**, limited to what's needed for purchase attribution, as described above
-- **Legal authorities**, if required by law, legal process, or to protect the rights, safety, or property of Moda or others
-- **A successor entity**, if Moda is involved in a merger, acquisition, or sale of assets, subject to this policy or a materially similar one
+- **Service providers** who perform services on our behalf, such as hosting and infrastructure, security, authentication, email delivery, and analytics, and who are bound by confidentiality and data-protection obligations
+- **Affiliate network partners and retailers**, as described in Section 4
+- **Others at your direction**, such as when you share an outfit. Anyone with the link can view a shared outfit, including its name and the items in it. Shared outfit pages do not display your name or account details.
+- **Legal authorities and others**, if required by law or legal process, or to protect the rights, safety, or property of Moda, our users, or others
+- **A successor entity**, if Moda is involved in a merger, acquisition, financing, or sale of assets, subject to this policy or a materially similar one
 
-## 4. Data Retention
+## 4. Retailers, Affiliate Links, and Third-Party Services
 
-We retain account information for as long as your account is active. Selfie images used for color analysis are not retained after processing, as described above. If you request deletion of your account, we delete your account and associated personal data (see Section 6).
+The Services contain links to third-party retailers, many of which are affiliate links. When you follow a link to a retailer, the retailer's site opens in a browser, and the retailer and our affiliate network partners may use cookies and similar technologies to recognize the referral and attribute any resulting purchase to Moda. Any purchase you make happens on the retailer's own website or app.
 
-## 5. Data Security
+Product images and other content in the Services may be delivered directly from retailers or other third parties, who may receive standard technical information, such as your IP address, when that content loads.
+
+We do not control these third parties. Their collection and use of information is governed by their own privacy policies, and we encourage you to review them.
+
+## 5. Data Retention
+
+We retain personal information for as long as your account is active or as needed to provide the Services and to fulfill the purposes described in this policy, unless a longer period is required or permitted by law.
+
+When you delete your account, we delete or de-identify the personal information associated with it, and any outfit links you have shared stop working. We may retain information that has been de-identified or aggregated so that it no longer identifies you, and information we need to keep to comply with legal obligations, resolve disputes, maintain security, or enforce our agreements. Content you remove within the App, and information held in backups and logs, may persist for a limited period before it is deleted.
+
+## 6. Data Security
 
 We take reasonable technical and organizational measures to protect your information. No method of transmission or storage is 100% secure, and we cannot guarantee absolute security.
 
-## 6. Your Choices and Rights
+## 7. Your Choices and Rights
 
 You may:
 
-- Access or correct your account information by contacting us at support@mymoda.style
-- Request deletion of your account and associated personal data at any time in the App or by emailing support@mymoda.style. We will delete your account and associated personal data when you ask us to. Deleting the App from your device does not delete your account; you need to request deletion in the App or by contacting us.
-- Decline to grant camera access, though this will disable features that require it (such as color analysis)
-- Delete the App at any time to stop all data collection going forward
+- Access or update your account information and preferences in the App, or by contacting us at support@mymoda.style
+- Delete your account at any time in the App or by emailing support@mymoda.style. Deleting the App from your device does not delete your account; you need to request deletion in the App or by contacting us.
+- Stop sharing an outfit at any time by disabling its link in the App
+- Decline to grant camera or photo access, though this will limit features that require it (such as color analysis)
+- Stop using the Services at any time to stop further collection of information
+Depending on where you live, you may have additional rights under applicable privacy law, such as the right to access, correct, or delete your personal information, to withdraw consent, or to make a complaint to a privacy regulator. Contact us to make a request, and we will respond as required by applicable law.
 
-Depending on your location, you may have additional rights under applicable privacy law. Contact us to make a request, and we will respond as required by applicable law.
+## 8. Children's Privacy
 
-## 7. Children's Privacy
+The Services are not directed to, and are not intended for use by, anyone under the age of 18. We do not knowingly collect personal information from anyone under 18. If we learn that we have collected information from a user under 18, we will take steps to delete it.
 
-The App is not directed to, and is not intended for use by, anyone under the age of 18. We do not knowingly collect personal information from anyone under 18. If we learn that we have collected information from a user under 18, we will take steps to delete it.
+## 9. International Users
 
-## 8. International Users
+Moda Technologies Inc. is incorporated in British Columbia, Canada, and this policy is governed by the laws of British Columbia, Canada (see our [Terms of Service](https://mymoda.style/terms-of-service.html) for details). Your information may be stored and processed in Canada, the United States, and other jurisdictions where we or our service providers operate. The laws of those jurisdictions may differ from the laws where you live, and your information may be accessible to courts and authorities there in accordance with their laws.
 
-Moda Technologies Inc. is incorporated in British Columbia, Canada, and this policy is governed by the laws of British Columbia, Canada (see our Terms of Service for details). If you access the App from outside Canada, your information may be processed in Canada or other jurisdictions where our service providers operate.
+## 10. Changes to This Policy
 
-## 9. Changes to This Policy
+We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the Services or by other reasonable means. Continued use of the Services after changes take effect constitutes acceptance of the revised policy.
 
-We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the App or by other reasonable means. Continued use of the App after changes take effect constitutes acceptance of the revised policy.
-
-## 10. Contact Us
+## 11. Contact Us
 
 If you have questions about this Privacy Policy or your information, contact us at:
 
-**Moda Technologies Inc.**
+**Moda Technologies Inc.**  
 Email: support@mymoda.style
