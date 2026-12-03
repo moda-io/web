@@ -150,19 +150,17 @@ export default function App() {
     <div className="min-h-screen bg-cream text-ink">
       <Header />
 
-      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[5fr_7fr] md:items-stretch md:px-8 md:pb-24 md:pt-16">
-        <div className="relative z-10 md:flex md:flex-col">
-          <div className="md:my-auto">
-            <h1 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight md:text-6xl lg:text-7xl">
-              Find clothes
-              <br />
-              you <span className="text-gold">love.</span>
-            </h1>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
-              Finally, an easy way to shop.
-            </p>
-          </div>
-          <div className="mt-8 flex flex-wrap items-center gap-3 md:mt-6 md:pb-[2%]">
+      <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[5fr_7fr] md:px-8 md:pb-24 md:pt-16">
+        <div className="relative z-10">
+          <h1 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight md:text-6xl lg:text-7xl">
+            Find clothes
+            <br />
+            you <span className="text-gold">love.</span>
+          </h1>
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
+            Finally, an easy way to shop.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <AppStoreBadge />
             <GooglePlayBadge />
           </div>
